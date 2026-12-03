@@ -1,4 +1,4 @@
-### Hi there, I'm Daf! 👋
+### Hi there, I'm Khadafi! 👋
 
 💻 Informatics Engineering Student & Lab Assistant  
 🚀 Currently building web & mobile apps  

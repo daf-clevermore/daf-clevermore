@@ -17,5 +17,6 @@
 ---
 
 #### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=daf-clevermore&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=daf-clevermore&layout=compact&theme=tokyonight)
+#### 📊 GitHub Stats
+[![GitHub Streak](https://streak-stats.demolab.com?user=daf-clevermore&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daf-clevermore&theme=tokyonight)
